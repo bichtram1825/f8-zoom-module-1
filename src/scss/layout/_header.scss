@@ -5,6 +5,10 @@ header {
     padding-top: 30px;
     padding-bottom: 30px;
 
+    .nav-logo {
+        display: none;
+    }
+
     .nav-bar,
     .nav-close {
         opacity: 0;
@@ -64,6 +68,10 @@ header {
     @include mixins.screen(lg) {
         .logo-wrapper {
             display: none;
+        }
+
+        .nav-logo {
+            display: block;
         }
 
         .nav-logo i {
@@ -135,8 +143,16 @@ header {
     }
 
     @include mixins.screen(md) {
+        nav {
+            padding-left: 20px;
+            padding-right: 0;
+        }
     }
 
     @include mixins.screen(sm) {
+        nav {
+            padding-left: 10px;
+            padding-right: 0;
+        }
     }
 }
