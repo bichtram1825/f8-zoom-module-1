@@ -1,0 +1,29 @@
+.white-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 35px;
+    background: var(--white);
+    color: var(--dark);
+    transition: all 0.3s ease;
+}
+
+.white-btn:hover {
+    background: var(--orange);
+    color: var(--white);
+}
+
+.primary-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 35px;
+    border: 1px solid transparent;
+    background: var(--orange);
+    color: var(--white);
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    color: var(--orange);
+    background: var(--white);
+    border: 1px solid var(--orange);
+}

@@ -1,0 +1,20 @@
+$grid-breakpoints: (
+    xxl: 1400px,
+    xl: 1200px,
+    lg: 992px,
+    md: 768px,
+    sm: 576px,
+);
+
+:root {
+    --heading-font: "Roboto Slab", serif;
+    --body-font: "Manrope", sans-serif;
+    --yellow-light: #F8EBC9;
+    --yellow: #FED464;
+    --dark: #0E1412;
+    --grey: #586863;
+    --green: #017848;
+    --white: #FFFFFF;
+    --orange: #FD6038;
+    --light-grey: #DBE1E3;
+}

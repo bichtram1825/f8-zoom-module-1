@@ -1,3 +1,142 @@
-.header {
-    height: 60px;
+@use "/scss/mixins.scss";
+
+header {
+    background: var(--yellow-light);
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    .nav-bar,
+    .nav-close {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    .header-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    nav {
+        display: flex;
+        flex: 1;
+
+        justify-content: center;
+
+        span {
+            transition: all 0.3s ease;
+        }
+
+        a {
+            padding: 10px 20px;
+        }
+
+        a::after {
+            content: "\f107";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            padding: 5px;
+        }
+
+        span:hover {
+            color: var(--orange);
+        }
+    }
+
+    .contact-wrapper {
+        a {
+            font-size: 2.2rem;
+            line-height: 32px;
+            font-weight: 700;
+        }
+    }
+
+    @include mixins.screen(xl) {
+        nav a {
+            padding: 10px 15px;
+        }
+    }
+
+    @include mixins.screen(lg) {
+        .logo-wrapper {
+            display: none;
+        }
+
+        .nav-logo i {
+            font-size: 3rem;
+            opacity: 1;
+            visibility: visible;
+        }
+
+        nav {
+            flex-direction: column;
+            gap: 40px;
+
+            position: fixed;
+            z-index: 5;
+            top: 0;
+            left: 0;
+            width: 40%;
+            height: 100vh;
+            padding: 30px 50px;
+
+            background: var(--white);
+
+            transform-origin: left;
+            transform: scale(0, 1);
+
+            opacity: 0;
+            visibility: hidden;
+
+            transition: all 0.3s ease;
+        }
+
+        .nav-close {
+            position: absolute;
+            top: 0;
+            right: 20px;
+            z-index: 10;
+
+            padding: 50px 20px;
+            font-size: 3rem;
+            color: var(--dark);
+        }
+
+        .overlay {
+            position: fixed;
+            z-index: 4;
+            inset: 0;
+
+            background: rgba(0,0,0,0.5);
+            opacity: 0;
+            visibility: hidden;
+            
+            transition: all 0.3s ease;
+        }
+
+        .nav-logo:has([type="checkbox"]:checked) ~ nav > .nav-close {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .nav-logo:has([type="checkbox"]:checked) ~ nav {
+            transform: scale(1, 1);
+            opacity: 1;
+            visibility: visible;
+        }
+        .nav-logo:has([type="checkbox"]:checked) ~ .nav-overlay > .overlay {
+            opacity: 1;
+            visibility: visible;
+        }
+    }
+
+    @include mixins.screen(md) {
+    }
+
+    @include mixins.screen(sm) {
+    }
 }
