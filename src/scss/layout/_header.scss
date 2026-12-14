@@ -26,6 +26,7 @@ header {
     }
 
     nav {
+        overflow-y: auto;
         display: flex;
         flex: 1;
 
@@ -35,19 +36,57 @@ header {
             transition: all 0.3s ease;
         }
 
-        a {
-            padding: 10px 20px;
+        span > a {
+            padding: 10px;
         }
 
-        a::after {
+        span > a::after {
             content: "\f107";
             font-family: "Font Awesome 6 Free";
             font-weight: 900;
             padding: 5px;
         }
 
-        span:hover {
+        span:hover > a {
             color: var(--orange);
+        }
+
+        > span {
+            position: relative;
+        }
+
+        ul {
+            position: absolute;
+            z-index: 5;
+            top: 40px;
+            left: 0;
+
+            background: var(--white);
+            width: 170px;
+            transform: scale(1,0);
+            transform-origin: top left;
+            transition: all .3s ease;
+        }
+
+        span:hover > ul {
+            transform: scale(1,1);
+        }
+
+        li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 10px;
+        }
+
+        li a {
+            display: inline-block;
+            transition: all .3s ease;
+        }
+
+        li:hover {
+            color: var(--orange);
+
         }
     }
 
@@ -88,7 +127,7 @@ header {
             z-index: 5;
             top: 0;
             left: 0;
-            width: 40%;
+            width: 50%;
             height: 100vh;
             padding: 30px 50px;
 
@@ -101,6 +140,11 @@ header {
             visibility: hidden;
 
             transition: all 0.3s ease;
+
+            span:hover ul {
+                position: relative;
+                top: -1px;
+            }
         }
 
         .nav-close {
