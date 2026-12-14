@@ -7,10 +7,6 @@
 @use "./layout/header";
 @use "./layout/footer";
 
-// pages
-@use "./pages/home";
-@use "./pages/about";
-
 // Components
 @use "./components/buttons";
 @use "./components/forms";
@@ -172,7 +168,7 @@ main > section {
 @include mixins.screen(sm) {
     h1 {
         font-weight: 700;
-        font-size: 5rem;
+        font-size: 4rem;
         line-height: 70px;
     }
 

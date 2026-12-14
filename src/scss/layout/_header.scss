@@ -26,7 +26,6 @@ header {
     }
 
     nav {
-        overflow-y: auto;
         display: flex;
         flex: 1;
 
@@ -63,13 +62,13 @@ header {
 
             background: var(--white);
             width: 170px;
-            transform: scale(1,0);
+            transform: scale(1, 0);
             transform-origin: top left;
-            transition: all .3s ease;
+            transition: all 0.3s ease;
         }
 
         span:hover > ul {
-            transform: scale(1,1);
+            transform: scale(1, 1);
         }
 
         li {
@@ -81,12 +80,11 @@ header {
 
         li a {
             display: inline-block;
-            transition: all .3s ease;
+            transition: all 0.3s ease;
         }
 
         li:hover {
             color: var(--orange);
-
         }
     }
 
@@ -120,6 +118,7 @@ header {
         }
 
         nav {
+            overflow-y: auto;
             flex-direction: column;
             gap: 40px;
 
@@ -163,10 +162,10 @@ header {
             z-index: 4;
             inset: 0;
 
-            background: rgba(0,0,0,0.5);
+            background: rgba(0, 0, 0, 0.5);
             opacity: 0;
             visibility: hidden;
-            
+
             transition: all 0.3s ease;
         }
 
