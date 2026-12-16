@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact</title>
+
+        <%- include("./partials/head.ejs") %>
+        <link rel="stylesheet" href="./scss/pages/_contact.scss" />
+    </head>
+    <body>
+        <%- include("./partials/header.ejs") %>
+        <main>
+            <div class="container">
+                <section class="title">
+                    <p class="p-1-md">Contact us</p>
+                    <h2>We Are Always Ready To Hear For You.</h2>
+                    <p class="p-2">
+                        The right move at the right time saves your investment.
+                        live the dream of expanding your business.
+                    </p>
+                </section>
+
+                <div class="form">
+                    <div class="row g-3">
+                        <div class="col-6 col-lg-12">
+                            <input
+                                type="text"
+                                name="name-input"
+                                id=""
+                                class="form__input p-3"
+                                placeholder="Enter your name ... "
+                            />
+                        </div>
+                        <div class="col-6 col-lg-12">
+                            <input
+                                type="text"
+                                name="company-input"
+                                id=""
+                                class="form__input p-3"
+                                placeholder="Company(Optional)"
+                            />
+                        </div>
+                        <div class="col-6 col-lg-12">
+                            <input
+                                type="email"
+                                name="email-input"
+                                id=""
+                                class="form__input p-3"
+                                placeholder="Your email ... "
+                            />
+                        </div>
+                        <div class="col-6 col-lg-12">
+                            <input
+                                type="tel"
+                                name="phone-input"
+                                id=""
+                                class="form__input p-3"
+                                placeholder="Phone number ... "
+                            />
+                        </div>
+
+                        <div class="col-12">
+                            <input
+                                type="text"
+                                name="text-input"
+                                id=""
+                                placeholder="Tell us about yourself..."
+                                class="form__input p-3"
+                            ></input>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#!" class="btn-2">Contact us</a>
+            </div>
+        </main>
+        <%- include("./partials/footer.ejs") %>
+        <script type="module" src="./main.js"></script>
+    </body>
+</html>

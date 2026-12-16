@@ -94,6 +94,9 @@
         margin-left: 20px;
         
     }
+    .email-input::placeholder {
+        color: var(--grey);
+    }
 
     .p-1 span {
         color: var(--yellow);

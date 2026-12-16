@@ -15,6 +15,7 @@ export default defineConfig({
                 about: path.resolve(__dirname, "src/about.html"),
                 practice: path.resolve(__dirname, "src/practice.html"),
                 blog: path.resolve(__dirname, "src/blog.html"),
+                contact: path.resolve(__dirname, "src/contact.html"),
             },
         },
     },
